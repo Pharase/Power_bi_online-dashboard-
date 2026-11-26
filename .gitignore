@@ -1,0 +1,4 @@
+# real phone-report exports contain debtor data: keep them out of git
+data/
+*.xlsx
+!Phone_report_dataset_update-sample.xlsx
