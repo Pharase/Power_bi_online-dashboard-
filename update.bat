@@ -1,6 +1,6 @@
 @echo off
-REM Activate conda environment and run the script
-
-CALL "User\miniconda3\Scripts\activate.bat" activate base
-python "bi_phonereport_update.py"
+REM Activate the conda base environment from the current user profile and run the script from this folder
+CALL "%USERPROFILE%\miniconda3\Scripts\activate.bat" base
+cd /d "%~dp0"
+python bi_phonereport_update.py %*
 pause
